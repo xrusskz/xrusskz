@@ -1,9 +1,5 @@
-![Stream Deck](https://raw.githubusercontent.com/xrusskz/streamdeck-plugins/main/wot-ping/images/gallery-1.png)
+![StatusWoT — окно Stream Deck](images/stream-deck.png)
 
-## Плагины для Stream Deck
+**StatusWoT** — плагин для Elgato Stream Deck: показывает число игроков онлайн на серверах World of Tanks (RU1–RU9, EU1–EU5, NA, ASIA и итоги по регионам). Цвет числа — по порогам игроков (30 000 / 20 000 / 10 000), у каждой строки свои шрифт, размер, цвет и положение, свой фон клавиши.
 
-**[WoT Ping](https://github.com/xrusskz/streamdeck-plugins/tree/main/wot-ping)** — пинг до серверов World of Tanks и «Мир танков» на клавише Stream Deck: три настраиваемые строки, окраска по порогам, свой фон.
-
-**[StatusWoT](https://github.com/xrusskz/streamdeck-plugins/tree/main/status-wot)** — сколько игроков онлайн на серверах World of Tanks: настраиваемые строки, окраска по порогам.
-
-➡ [Страница плагинов на GitHub](https://github.com/xrusskz/streamdeck-plugins)
+[**Страница плагина StatusWoT →**](https://github.com/xrusskz/streamdeck-plugins/tree/main/status-wot)
